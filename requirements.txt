@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pdfminer.six
+pikepdf
+pytesseract
+pdf2image
+python-dateutil
+opencv-python
+Pillow
+python-multipart
