@@ -1,7 +1,7 @@
 from fastapi import FastAPI, UploadFile, File, Form
 from extract_text_from_pdf import extract_pdf_text_from_bytes
 from ocr_processing import ocr_pdf_from_bytes
-from aadhaar_extractor import extract_aadhaar_details
+from aadhaar_extractor import extract_aadhaar_details 
 
 app = FastAPI(title="Bank Statement Analyzer")
 
